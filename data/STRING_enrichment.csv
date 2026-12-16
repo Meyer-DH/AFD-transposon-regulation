@@ -1,0 +1,6 @@
+term ID,term description,false discovery rate
+WBPhenotype:0000306,Transgene expression variant,1.91e-57
+WBPhenotype:0001236,Transgene expression increased,4.97e-37
+WBPhenotype:0000067,Organism stress response variant,1.39e-15
+WBPhenotype:0001593,Transgene silencing variant,5.53e-07
+WBPhenotype:0000745,Transposon silencing variant,9.14e-06
